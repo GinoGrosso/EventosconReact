@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventShow - Eventos Musicales</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">🎟️ EventShow</a>
+            
+            <form id="loginForm" class="login-form">
+                <input type="text" id="username" placeholder="Usuario" required>
+                <input type="password" id="password" placeholder="Contraseña" required>
+                <button type="submit" class="btn-gaming">Login</button>
+            </form>
+
+            <div id="userInfo" class="user-info" style="display: none;">
+                <span id="userNameDisplay"></span>
+                <button id="logoutBtn" class="btn-gaming logout-btn">Salir</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero">
+            <h1>Descubre tu próximo <span class="highlight">Concierto</span></h1>
+            <p>La cartelera musical más extensa del año a un solo clic.</p>
+        </section>
+
+        <div class="container loading">
+            <!-- app.js renderizará dinámicamente aquí -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 EventShow - Examen React Vanilla JS</p>
+    </footer>
+
+    <script src="js/login.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

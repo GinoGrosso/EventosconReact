@@ -1,0 +1,18 @@
+{
+  "usuarios": [
+    {
+      "username": "vipuser",
+      "password": "vipuser123",
+      "firstName": "VIP",
+      "lastName": "Fan",
+      "rol": "vip"
+    },
+    {
+      "username": "admin",
+      "password": "adminpassword",
+      "firstName": "Administrador",
+      "lastName": "Sistema",
+      "rol": "admin"
+    }
+  ]
+}
